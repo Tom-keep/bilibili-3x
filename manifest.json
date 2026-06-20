@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Bilibili 3x Shortcut",
+  "version": "1.0.0",
+  "description": "Press Alt+3 on bilibili video pages to switch playback to 3x speed.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.bilibili.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
